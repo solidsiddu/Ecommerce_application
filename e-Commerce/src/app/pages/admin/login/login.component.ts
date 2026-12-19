@@ -19,7 +19,7 @@ export class LoginComponent {
 
   onLogin(){
     if(this.loginObj.userName=="admin" && this.loginObj.password == "334455") {
-      this.router.navigateByUrl('/products')
+      this.router.navigateByUrl('/landing')
 
     }else{
       alert('wrong Credentials')

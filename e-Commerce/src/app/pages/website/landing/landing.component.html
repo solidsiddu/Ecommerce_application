@@ -1,1 +1,77 @@
-<p>landing works!</p>
+<div class="storefront">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">F</span>
+      <span class="brand-name">Flipkart</span>
+    </div>
+    <button class="travel" type="button"><i class="bi bi-airplane-fill"></i> Travel</button>
+    <div class="location"><i class="bi bi-geo-alt-fill"></i> Location not set <button type="button">Select delivery location <i class="bi bi-chevron-right"></i></button></div>
+  </header>
+
+  <div class="search-row">
+    <label class="search">
+      <i class="bi bi-search"></i>
+      <input type="search" placeholder="Search for products, brands and more" aria-label="Search products">
+    </label>
+    <nav class="account-nav" aria-label="Account navigation">
+      <button type="button"><i class="bi bi-person-circle"></i> Login <i class="bi bi-chevron-down"></i></button>
+      <button type="button">More <i class="bi bi-chevron-down"></i></button>
+      <button type="button"><i class="bi bi-cart3"></i> Cart</button>
+    </nav>
+  </div>
+
+  <nav class="categories" aria-label="Product categories">
+    <button type="button" [class.active]="activeCategory === 'For You'" [attr.aria-pressed]="activeCategory === 'For You'" (click)="selectCategory('For You')"><span class="category-icon bag"><i class="bi bi-bag"></i></span><span>For You</span></button>
+    <button type="button" [class.active]="activeCategory === 'Fashion'" [attr.aria-pressed]="activeCategory === 'Fashion'" (click)="selectCategory('Fashion')"><span class="category-icon"><i class="bi bi-person-standing"></i></span><span>Fashion</span></button>
+    <button type="button" [class.active]="activeCategory === 'Mobiles'" [attr.aria-pressed]="activeCategory === 'Mobiles'" (click)="selectCategory('Mobiles')"><span class="category-icon"><i class="bi bi-phone"></i></span><span>Mobiles</span></button>
+    <button type="button" [class.active]="activeCategory === 'Electronics'" [attr.aria-pressed]="activeCategory === 'Electronics'" (click)="selectCategory('Electronics')"><span class="category-icon"><i class="bi bi-laptop"></i></span><span>Electronics</span></button>
+    <button type="button" [class.active]="activeCategory === 'Beauty'" [attr.aria-pressed]="activeCategory === 'Beauty'" (click)="selectCategory('Beauty')"><span class="category-icon"><i class="bi bi-droplet"></i></span><span>Beauty</span></button>
+    <button type="button" [class.active]="activeCategory === 'Home'" [attr.aria-pressed]="activeCategory === 'Home'" (click)="selectCategory('Home')"><span class="category-icon"><i class="bi bi-house"></i></span><span>Home</span></button>
+    <button type="button" [class.active]="activeCategory === 'Appliances'" [attr.aria-pressed]="activeCategory === 'Appliances'" (click)="selectCategory('Appliances')"><span class="category-icon"><i class="bi bi-blender"></i></span><span>Appliances</span></button>
+    <button type="button" [class.active]="activeCategory === 'Toys & Baby'" [attr.aria-pressed]="activeCategory === 'Toys & Baby'" (click)="selectCategory('Toys & Baby')"><span class="category-icon"><i class="bi bi-controller"></i></span><span>Toys &amp; Baby</span></button>
+    <button type="button" [class.active]="activeCategory === 'Food & More'" [attr.aria-pressed]="activeCategory === 'Food & More'" (click)="selectCategory('Food & More')"><span class="category-icon"><i class="bi bi-basket"></i></span><span>Food &amp; More</span></button>
+    <button type="button" [class.active]="activeCategory === 'Auto accessories'" [attr.aria-pressed]="activeCategory === 'Auto accessories'" (click)="selectCategory('Auto accessories')"><span class="category-icon"><i class="bi bi-car-front"></i></span><span>Auto accessories</span></button>
+    <button type="button" [class.active]="activeCategory === 'Sports & Fitness'" [attr.aria-pressed]="activeCategory === 'Sports & Fitness'" (click)="selectCategory('Sports & Fitness')"><span class="category-icon"><i class="bi bi-trophy"></i></span><span>Sports &amp; Fitness</span></button>
+    <button type="button" [class.active]="activeCategory === 'Furniture'" [attr.aria-pressed]="activeCategory === 'Furniture'" (click)="selectCategory('Furniture')"><span class="category-icon"><i class="bi bi-lamp"></i></span><span>Furniture</span></button>
+    <button type="button" [class.active]="activeCategory === 'Books'" [attr.aria-pressed]="activeCategory === 'Books'" (click)="selectCategory('Books')"><span class="category-icon"><i class="bi bi-book"></i></span><span>Books</span></button>
+    <button type="button" [class.active]="activeCategory === '2 Wheelers'" [attr.aria-pressed]="activeCategory === '2 Wheelers'" (click)="selectCategory('2 Wheelers')"><span class="category-icon"><i class="bi bi-scooter"></i></span><span>2 Wheelers</span></button>
+  </nav>
+
+  <main>
+    <section class="hero-grid" aria-label="Featured promotions">
+      <article class="hero-card hero-red">
+        <div><span class="sale-tag">GRWM<br>GRWM<br>SALE</span><h2>Fastrack Flex Pro band<br>Just ₹4,499*</h2><p>Sale is live!</p></div>
+        <div class="product-art watch"><i class="bi bi-watch"></i></div>
+      </article>
+      <article class="hero-card hero-green">
+        <div><span class="mini-logo">MIVI</span><h2>Mivi One 5G</h2><h3>From ₹13,999*</h3><p>Up to 8 GB RAM + 128 GB storage</p></div>
+        <div class="product-art phone"><i class="bi bi-phone"></i></div>
+      </article>
+      <article class="hero-card hero-cream">
+        <div><span class="mini-logo dark">Vibe 2 5G</span><h2>Vibe 2 5G | Sale is live</h2><h3>From ₹13,999*</h3><p>50 MP AI camera | 6000 mAh</p></div>
+        <div class="product-art phone pale"><i class="bi bi-phone"></i></div>
+      </article>
+    </section>
+
+    <section class="sale-section">
+      <h1>GRWM GRWM Sale</h1>
+      <div class="sale-grid">
+        <article class="sale-card">
+          <div class="sale-image shoes"><i class="bi bi-person-walking"></i><span>AD</span></div>
+          <div class="offer">Min. 75% Off</div>
+          <h2>Elegance in motion</h2>
+        </article>
+        <article class="sale-card">
+          <div class="sale-image baby"><i class="bi bi-stars"></i><span>AD</span></div>
+          <div class="offer">Up to 40% Off*</div>
+          <h2>Soft &amp; gentle</h2>
+        </article>
+        <article class="sale-card">
+          <div class="sale-image watch-card"><i class="bi bi-smartwatch"></i><span>AD</span></div>
+          <div class="offer">Just ₹1,199</div>
+          <h2>Bluetooth calling</h2>
+        </article>
+      </div>
+    </section>
+  </main>
+</div>
