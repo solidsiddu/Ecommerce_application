@@ -1,0 +1,16 @@
+{
+  "terminal.integrated.defaultProfile.windows": "PowerShell with Git",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell with Git": {
+      "path": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": ["-NoExit"],
+      "env": {
+        "PATH": "C:\\Program Files\\Git\\cmd;${env:PATH}"
+      },
+      "icon": "terminal-powershell"
+    }
+  },
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Program Files\\Git\\cmd;${env:PATH}"
+  }
+}

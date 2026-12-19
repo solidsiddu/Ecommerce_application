@@ -1,0 +1,220 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f5f5f5;
+  color: #1f1f1f;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.for-you-page {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: #fff;
+  min-height: 100vh;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 18px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+.back-button {
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #2455f4;
+  font-size: 20px;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #ffe500;
+  color: #2455f4;
+  font-size: 24px;
+}
+
+.header-title {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+main {
+  padding: 24px 28px 40px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.featured-card {
+  min-height: 240px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #3a0a43, #6b1a55);
+  color: #fff;
+  padding: 20px;
+  position: relative;
+}
+
+.featured-copy {
+  width: 58%;
+  z-index: 1;
+}
+
+.featured-copy h2 {
+  font-size: 22px;
+  line-height: 1.2;
+  margin: 16px 0 8px;
+}
+
+.featured-copy p {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.featured-copy del {
+  margin-left: 6px;
+  font-size: 12px;
+  opacity: .75;
+}
+
+.featured-copy span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.featured-copy strong {
+  display: inline-block;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #fff9c9;
+  color: #4a0a42;
+  font-size: 13px;
+}
+
+.rating {
+  display: inline-block !important;
+  width: auto;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: #fff7ca;
+  color: #3b0a3e;
+  font-weight: 700;
+}
+
+.rating i {
+  font-size: 11px;
+}
+
+.phone-visual {
+  position: absolute;
+  right: 4%;
+  bottom: -10px;
+  font-size: 160px;
+  color: #97a9dd;
+  transform: rotate(-7deg);
+  opacity: .95;
+}
+
+.phone-visual.nothing {
+  color: #8db8e8;
+}
+
+.phone-visual.ai {
+  color: #d8d9df;
+}
+
+.brands-section {
+  margin-top: 30px;
+}
+
+.brands-section h1 {
+  margin: 0 0 16px;
+  font-size: 22px;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 14px 12px;
+}
+
+.brand-card {
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.phone-icon {
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fff, #ece7dc);
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+  font-size: clamp(28px, 4vw, 58px);
+}
+
+.phone-icon.blue { color: #0d6efd; }
+.phone-icon.green { color: #3d7251; }
+.phone-icon.sky { color: #4fa5d6; }
+.phone-icon.purple { color: #7b4aad; }
+.phone-icon.cyan { color: #24a6b6; }
+.phone-icon.orange { color: #f06d35; }
+.phone-icon.indigo { color: #4f62ba; }
+.phone-icon.red { color: #ba4040; }
+.phone-icon.dark { color: #30363b; }
+.phone-icon.navy { color: #193b74; }
+.phone-icon.gold { color: #b48a35; }
+.phone-icon.aqua { color: #2c98a7; }
+.phone-icon.graphite { color: #55575c; }
+.phone-icon.silver { color: #a8a8a8; }
+.phone-icon.lime { color: #7da126; }
+.phone-icon.olive { color: #839747; }
+.phone-icon.charcoal { color: #292929; }
+.phone-icon.google { color: #4285f4; }
+
+@media (max-width: 950px) {
+  .featured-grid { grid-template-columns: 1fr 1fr; }
+  .featured-card:last-child { display: none; }
+  .brands-grid { grid-template-columns: repeat(6, 1fr); }
+}
+
+@media (max-width: 650px) {
+  main { padding: 16px 12px 30px; }
+  .featured-grid { grid-template-columns: 1fr; }
+  .featured-card:last-child { display: flex; }
+  .featured-card { min-height: 210px; }
+  .brands-grid { grid-template-columns: repeat(3, 1fr); }
+  .header-title { display: none; }
+}
