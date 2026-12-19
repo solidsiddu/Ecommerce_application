@@ -1,1 +1,42 @@
-<p>category-products works!</p>
+<div class="fashion-page">
+  <header class="page-header">
+    <button type="button" class="back-button" aria-label="Go back" (click)="goBack()">
+      <i class="bi bi-arrow-left"></i>
+    </button>
+    <div class="brand"><span class="brand-mark">F</span><span>Flipkart</span></div>
+    <div class="header-title">Fashion</div>
+  </header>
+
+  <main>
+    <section class="deals-grid" aria-label="Featured fashion deals">
+      @for (deal of featuredDeals; track deal.title) {
+        <article class="deal-card" [class]="deal.theme">
+          <div class="deal-copy">
+            <span class="sale-label">GRWM · SALE</span>
+            <h1>{{ deal.title }}</h1>
+            <h2>{{ deal.subtitle }}</h2>
+            <p>{{ deal.offer }}</p>
+          </div>
+          <i class="bi deal-icon" [class]="deal.icon"></i>
+        </article>
+      }
+    </section>
+
+    <section class="fashion-section">
+      <div class="section-heading">
+        <h2>Shop fashion</h2>
+        <span>Top picks for you</span>
+      </div>
+      <div class="fashion-grid">
+        @for (category of fashionCategories; track category.name) {
+          <button type="button" class="fashion-card">
+            <span class="fashion-image" [class]="category.tone">
+              <i class="bi" [class]="category.icon"></i>
+            </span>
+            <span class="fashion-name">{{ category.name }}</span>
+          </button>
+        }
+      </div>
+    </section>
+  </main>
+</div>

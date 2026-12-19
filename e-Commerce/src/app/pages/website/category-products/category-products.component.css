@@ -1,0 +1,228 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f4f5f7;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fashion-page {
+  max-width: 1440px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 18px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+.back-button {
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #2455f4;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #ffe500;
+  color: #2455f4;
+  font-size:24px;
+}
+
+.header-title {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+main {
+  padding: 24px 28px 40px;
+  background: #f5f5f5;
+}
+
+.deals-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1.35fr 1fr;
+  gap: 16px;
+}
+
+.deal-card {
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 24px;
+  border-radius: 14px;
+  color: #fff;
+  position: relative;
+}
+
+.deal-card.jewellery {
+  background: linear-gradient(120deg, #092a5b, #0a5e92);
+}
+
+.deal-card.fashion {
+  background: linear-gradient(120deg, #092a5b, #15467a);
+}
+
+.deal-card.shoes {
+  background: linear-gradient(120deg, #ed1c24, #bf0710);
+}
+
+.deal-copy {
+  width: 60%;
+  z-index: 1;
+}
+
+.sale-label {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: #ff8a00;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.deal-copy h1 {
+  margin: 22px 0 6px;
+  font-size: clamp(22px, 2.2vw, 32px);
+  line-height: 1.05;
+}
+
+.deal-copy h2 {
+  margin: 0 0 10px;
+  color: #ffe765;
+  font-size: clamp(19px, 1.8vw, 27px);
+  text-transform: uppercase;
+}
+
+.deal-copy p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.deal-icon {
+  position: absolute;
+  right: 5%;
+  bottom: -25px;
+  color: rgba(255,255,255,.88);
+  font-size: clamp(110px, 12vw, 180px);
+  transform: rotate(-8deg);
+}
+
+.fashion-section {
+  margin-top: 28px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.section-heading span {
+  color: #666;
+  font-size: 13px;
+}
+
+.fashion-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 14px 12px;
+}
+
+.fashion-card {
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  cursor: pointer;
+  color: #202124;
+  font-size: 13px;
+}
+
+.fashion-image {
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #e1e1e1;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #fff, #ece7dc);
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+  font-size: clamp(34px, 5vw, 70px);
+  color: #3d4147;
+}
+
+.fashion-image i {
+  transform: rotate(-4deg);
+}
+
+.fashion-name {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fashion-image.peach { background: linear-gradient(145deg, #fff7ed, #e8b48f); color: #7a3e31; }
+.fashion-image.blue { background: linear-gradient(145deg, #f5fbff, #a9cbdf); color: #1b5273; }
+.fashion-image.green { background: linear-gradient(145deg, #f9fff7, #afd0a6); color: #35633c; }
+.fashion-image.gray { background: linear-gradient(145deg, #fff, #bec4c9); color: #31363b; }
+.fashion-image.gold { background: linear-gradient(145deg, #fffaf0, #d9bd74); color: #805a10; }
+.fashion-image.cyan { background: linear-gradient(145deg, #f5feff, #98ccd2); color: #27656c; }
+.fashion-image.violet { background: linear-gradient(145deg, #faf8ff, #aaa3d9); color: #4f4a88; }
+.fashion-image.sky { background: linear-gradient(145deg, #f7fcff, #9fc7dc); color: #315a70; }
+.fashion-image.cream { background: linear-gradient(145deg, #fffdf7, #ddd2bd); color: #766b55; }
+.fashion-image.olive { background: linear-gradient(145deg, #fbfdf5, #b4b98e); color: #59613e; }
+.fashion-image.navy { background: linear-gradient(145deg, #f4f7ff, #8897b4); color: #263b64; }
+.fashion-image.rose { background: linear-gradient(145deg, #fff8f9, #d9a6af); color: #803c48; }
+.fashion-image.teal { background: linear-gradient(145deg, #f5ffff, #95c5c2); color: #315e5c; }
+.fashion-image.black { background: linear-gradient(145deg, #f7f7f7, #9fa1a4); color: #242424; }
+
+@media (max-width: 1050px) {
+  .deals-grid { grid-template-columns: 1fr 1fr; }
+  .deal-card:last-child { display: none; }
+  .fashion-grid { grid-template-columns: repeat(6, 1fr); }
+}
+
+@media (max-width: 700px) {
+  main { padding: 16px 12px 30px; }
+  .deals-grid { grid-template-columns: 1fr; }
+  .deal-card:last-child { display: flex; }
+  .deal-card { min-height: 210px; }
+  .fashion-grid { grid-template-columns: repeat(3, 1fr); }
+  .header-title { display: none; }
+}
