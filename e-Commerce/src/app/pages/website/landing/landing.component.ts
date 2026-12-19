@@ -18,6 +18,10 @@ export class LandingComponent {
       void this.router.navigateByUrl('/for-you');
       return;
     }
+    if (category === 'Fashion') {
+      void this.router.navigateByUrl('/fashion');
+      return;
+    }
     this.activeCategory = category;
   }
 }
