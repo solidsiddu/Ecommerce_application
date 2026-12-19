@@ -23,7 +23,13 @@ export const routes: Routes = [
   },
   {
     path:'for-you',
-    component:ForYouComponent
+    component:ForYouComponent,
+    data: { title: 'For You' }
+  },
+  {
+    path:'mobile',
+    component:ForYouComponent,
+    data: { title: 'Mobiles' }
   },
   {
     path:'fashion',

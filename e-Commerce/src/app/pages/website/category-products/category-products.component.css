@@ -186,10 +186,6 @@ main {
   color: #3d4147;
 }
 
-.fashion-image i {
-  transform: rotate(-4deg);
-}
-
 .fashion-name {
   max-width: 100%;
   overflow: hidden;
