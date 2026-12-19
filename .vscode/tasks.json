@@ -206,6 +206,62 @@
 			"isBackground": false,
 			"problemMatcher": [],
 			"group": "build"
+		},
+		{
+			"label": "build-mobile-navigation",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-mobile-navigation-final",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-mobile-navigation-check",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-clean-warnings",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-clean-warnings-final",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "start-ecommerce-dev-server",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run start -- --host 127.0.0.1 --port 4200",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "start-ecommerce-dev-server-2",
+			"type": "shell",
+			"command": "npm --prefix e-Commerce run start -- --host=127.0.0.1 --port=4200",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
 		}
 	]
 }

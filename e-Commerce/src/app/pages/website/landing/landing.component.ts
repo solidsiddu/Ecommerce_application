@@ -22,6 +22,10 @@ export class LandingComponent {
       void this.router.navigateByUrl('/fashion');
       return;
     }
+    if (category === 'Mobiles') {
+      void this.router.navigateByUrl('/mobile');
+      return;
+    }
     this.activeCategory = category;
   }
 }
